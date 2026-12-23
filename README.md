@@ -23,6 +23,7 @@ Before that, I built chatbots that answer from web pages, object detection with 
 |---|---|---|
 | [filemaker-ai-docintel](https://github.com/krishnamoorthy05/filemaker-ai-docintel) | Reads ship inspection documents and lab reports into FileMaker, and sends alerts to Microsoft Teams | Runs on made-up documents and a stand-in FileMaker server. Not yet tried on a live one |
 | [vessel-hull-defect-vision](https://github.com/krishnamoorthy05/vessel-hull-defect-vision) | Checks hull and tank photos for rust, cracks and pitting, for a surveyor to confirm | Tested on computer-drawn photos only |
+| [factory-downtime-copilot](https://github.com/krishnamoorthy05/factory-downtime-copilot) | Groups machine downtime by cause, spots odd sensor readings and writes a shift summary for Microsoft Teams | Tested on made-up data only |
 | [Vehicle counting and speed](https://github.com/krishnamoorthy05/Intelligent-Object-Counting-and-Speed-Monitoring-System-using-YOLOv8) | Finds, tracks and counts vehicles in video, in a small web app | Speed is in pixels per second, not km/h |
 | [Bean disease detection](https://github.com/krishnamoorthy05/Smart-Disease-Detection-for-Farmers) | Spots diseases in bean crops from photos | Notebook and trained model included |
 
