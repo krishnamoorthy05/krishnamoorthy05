@@ -1,6 +1,6 @@
 # Hi, I'm Krishnamoorthy
 
-I'm an AI software engineer. I add practical AI to the systems businesses already use, mostly with **Claris FileMaker**, **Microsoft 365** and **Python**.
+I'm an AI software engineer. I add practical AI to the systems businesses already use, mostly with **Claris FileMaker**, **Microsoft** and **Python**.
 
 ## What I've worked on
 
